@@ -1,0 +1,5 @@
+team,wins,win_pct,std_error,ci_95_lo,ci_95_hi,margin
+Paris Saint-Germain,39682,39.68,0.1547,39.38,39.98,0.303
+Arsenal FC,23669,23.67,0.1344,23.41,23.93,0.263
+Atletico Madrid,22272,22.27,0.1316,22.01,22.53,0.258
+Bayern Munich,14377,14.38,0.111,14.16,14.6,0.217

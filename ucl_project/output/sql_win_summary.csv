@@ -1,0 +1,5 @@
+full_name,country,league,strength,win_pct,finalist_pct,rank
+Paris Saint-Germain,France,Ligue 1,0.72,39.68,72.93,1
+Arsenal FC,England,Premier League,0.62,23.67,50.5,2
+Atletico Madrid,Spain,La Liga,0.58,22.27,49.5,3
+Bayern Munich,Germany,Bundesliga,0.68,14.38,27.07,4
